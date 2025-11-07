@@ -1,0 +1,39 @@
+.img {
+    width: 200px;
+    height: 200px;
+}
+
+.text-area {
+    border-radius: 5px;
+}
+
+.msg-to-chatbot-container {
+    text-align: right;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.msg-to-chatbot {
+    color: black;
+    background-color: #c6d4e1;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    border-radius: 16px;
+    padding: 10px;
+}
+
+.msg-from-chatbot-container {
+    text-align: left;
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.msg-from-chatbot {
+    color: white;
+    background-color: #ac5707;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 900;
+    border-radius: 16px;
+    padding: 10px;
+    
+}
